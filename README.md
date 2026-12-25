@@ -1,2 +1,2 @@
 # Parana-Map
-my mod
+my mod  password "parana"
